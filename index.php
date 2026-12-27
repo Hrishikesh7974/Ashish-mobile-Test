@@ -149,9 +149,11 @@ $categories = ['Smartphones','iPhone','Android Phones','Keypad Phones','Second H
 $brand = trim($_GET['brand'] ?? '');
 $category = trim($_GET['category'] ?? '');
 $status = trim($_GET['status'] ?? '');
+$condition = trim($_GET['condition'] ?? '');
 $q = trim($_GET['q'] ?? '');
 
-$filteredItems = array_values(array_filter($all, function($p) use ($brand,$category,$status,$q) {
+$filteredItems = array_values(array_filter($all, function($p) use ($brand,$category,$status,$condition,$q) {
+    if ($condition !== '' && strcasecmp($p['condition'] ?? '', $condition) !== 0) return false;
     if ($brand !== '' && strcasecmp($p['brand'] ?? '', $brand) !== 0) return false;
     if ($category !== '' && strcasecmp($p['category'] ?? '', $category) !== 0) return false;
     if ($status !== '' && ($p['status'] ?? '') !== $status) return false;

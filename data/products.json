@@ -1,0 +1,85 @@
+[
+    {
+        "id": "e2c10898ab50fe9f",
+        "name": "Oneplus N6x",
+        "brand": "OnePlus",
+        "model": "8/128",
+        "category": "Android Phones",
+        "price": 18500,
+        "status": "Available",
+        "top_deal": true,
+        "description": "",
+        "image": "uploads/products/ee5507803b155fd20964896c.png",
+        "images": [
+            "uploads/products/ee5507803b155fd20964896c.png"
+        ],
+        "color": "",
+        "condition": "Second Hand",
+        "video": ""
+    },
+    {
+        "id": "462cec7a7f819600",
+        "name": "Samsung S26",
+        "brand": "Samsung",
+        "model": "",
+        "category": "Android Phones",
+        "price": 67500,
+        "status": "Available",
+        "top_deal": true,
+        "description": "",
+        "image": "uploads/products/11bb1a23106ba20e79e5d3ca.png",
+        "images": [
+            "uploads/products/11bb1a23106ba20e79e5d3ca.png"
+        ]
+    },
+    {
+        "id": "753da4c137c302ed",
+        "name": "Google Pixel",
+        "brand": "Other",
+        "model": "8/256",
+        "category": "Android Phones",
+        "price": 125000,
+        "status": "Available",
+        "top_deal": true,
+        "description": "",
+        "image": "uploads/products/3402b23ed1052beec3df0ab1.png",
+        "images": [
+            "uploads/products/3402b23ed1052beec3df0ab1.png"
+        ],
+        "color": "Black",
+        "condition": "New",
+        "video": ""
+    },
+    {
+        "id": "8a1225f5610e70e7",
+        "name": "Poco m6",
+        "brand": "POCO",
+        "model": "6GB / 128GB",
+        "color": "Blue",
+        "category": "Second Hand",
+        "price": 500,
+        "status": "Available",
+        "top_deal": false,
+        "description": "Original Bill & Box",
+        "image": "",
+        "images": [],
+        "video": "",
+        "condition": "New"
+    },
+    {
+        "id": "5b307cc6513bf377",
+        "name": "iPhone",
+        "brand": "Apple",
+        "model": "12GB / 256GB",
+        "color": "White",
+        "category": "iPhone",
+        "condition": "New",
+        "price": 25000,
+        "status": "Available",
+        "top_deal": false,
+        "description": "Original Bill & Box • Super Mint Condition • 1 Year Brand Warranty • All Accessories Included",
+        "image": "",
+        "images": [],
+        "video": ""
+    }
+]

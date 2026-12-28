@@ -1,14 +1,12 @@
 FROM php:8.2-apache
 
-# Extra MPM modules disable karke sirf mpm_prefork enable karein
-RUN a2dismod mpm_event mpm_worker 2>/dev/null || true \
-    && a2enmod mpm_prefork rewrite
+# Extra MPM config files ko force-delete karein
+RUN rm -f /etc/apache2/mods-enabled/mpm_event.* /etc/apache2/mods-enabled/mpm_worker.* \
+    && ln -sf /etc/apache2/mods-available/mpm_prefork.load /etc/apache2/mods-enabled/mpm_prefork.load \
+    && ln -sf /etc/apache2/mods-available/mpm_prefork.conf /etc/apache2/mods-enabled/mpm_prefork.conf \
+    && a2enmod rewrite
 
-# Apni website files copy karein
 COPY . /var/www/html/
-
-# Permissions set karein (JSON/uploads write karne ke liye)
 RUN chown -R www-data:www-data /var/www/html
 
-# Apache port 80 par chalega
 EXPOSE 80
